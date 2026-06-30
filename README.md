@@ -7,7 +7,7 @@ published to **GitHub Pages** through a **GitHub Actions** workflow.
 
 _Or any repo name → `https://achalabhishek.github.io/<repo-name>/`_
 
----
+----
 
 ## What's inside
 
