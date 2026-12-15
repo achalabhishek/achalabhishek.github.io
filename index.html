@@ -20,7 +20,33 @@
   <meta name="twitter:title" content="Achal Abhishek — Technical Documentation Manager">
   <meta name="twitter:description" content="Docs-as-code, API and developer documentation, and AI-assisted help systems. 13+ years in Telecom AI, SaaS, Biometrics and Aerospace.">
   <meta name="twitter:image" content="https://achalabhishek.github.io/og-image.png">
-  <style>
+    <script>
+    /* The app replaces the whole document at runtime, which drops the head
+       above. Crawlers read the served HTML and are unaffected; this keeps the
+       tab title, lang and description right for anyone with the page open. */
+    (function () {
+      var TITLE = 'Achal Abhishek — Technical Documentation Manager | AI-Assisted Documentation & Docs-as-Code';
+      var DESC = 'Technical Documentation Manager with 13+ years across Telecom AI, SaaS, Biometrics and Aerospace. Docs-as-code pipelines, API and developer documentation, RAG help assistants, and a documentation agent that keeps help content in step with every release.';
+      function apply() {
+        if (document.title !== TITLE) { document.title = TITLE; }
+        var root = document.documentElement;
+        if (root && root.lang !== 'en') { root.lang = 'en'; }
+        var head = document.head;
+        if (head && !head.querySelector('meta[name="description"]')) {
+          var m = document.createElement('meta');
+          m.setAttribute('name', 'description');
+          m.setAttribute('content', DESC);
+          head.appendChild(m);
+        }
+      }
+      apply();
+      var ticks = 0;
+      var timer = setInterval(function () { apply(); if (++ticks > 40) { clearInterval(timer); } }, 250);
+      document.addEventListener('DOMContentLoaded', apply);
+      window.addEventListener('load', apply);
+    })();
+  </script>
+<style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: #faf9f5; display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
     #__bundler_loading { position: fixed; bottom: 20px; right: 20px; font: 13px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; color: #666; background: #fff; padding: 8px 14px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); z-index: 10000; }
